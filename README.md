@@ -1,1 +1,0 @@
-# JWST-BEACON-DR2-Galaxy-Analysis
